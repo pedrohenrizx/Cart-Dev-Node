@@ -1,0 +1,21 @@
+{
+  "name": "shopee-carrinho-cli",
+  "version": "1.0.0",
+  "description": "Sistema de carrinho de compras inspirado na Shopee, executado no terminal, desenvolvido em Node.js.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "keywords": [
+    "carrinho",
+    "terminal",
+    "shopee",
+    "nodejs",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
